@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: contacthub
+
+  # 1. Database Connection Settings
+  datasource:
+    url: jdbc:postgresql://localhost:5432/school_db
+    username: postgres
+    password: postgres123  # Change this to your actual password
+    driver-class-name: org.postgresql.Driver
+
+  # 2. Hibernate/JPA Settings
+  jpa:
+    hibernate:
+      # 'update' automatically creates tables based on your Java code
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+# 3. Server Setting
+server:
+  port: 8080
